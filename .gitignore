@@ -10,3 +10,6 @@
 # Python 缓存
 __pycache__/
 *.pyc
+
+# 本地 Milvus Lite 数据库
+milvus.db/
