@@ -49,7 +49,7 @@ _client = OpenAI(
 @mcp.tool()
 def get_the_rag_text(query: str, limit: int = 5) -> list[dict]:
     """
-    获取指定rag数据库中的知识
+    获取指定rag数据库中的知识，目前数据库中只有langchain1.2相关的知识
 
     Args:
         query: 需要进行查询的问题（会向量化后在rag库中进行查询）
